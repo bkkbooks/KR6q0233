@@ -1,0 +1,222 @@
+canonical_identifier: bkk:krp/KR6q0233/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0233/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 別菴禪師同門錄
+  identifiers:
+    krp: KR6q0233
+    cbeta: J39nB445
+    cbeta_old_id: J39nB445
+    authorityid: CA0006053
+    json_key: JB445
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J39/J39nB445.xml
+    old_id: J39nB445
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0233_000-J.yaml, hash: 'sha256:51fb17c96a98587ba31f63a10316a6a153d35852df2a8460155b5322df925ed5'}
+  - {seq: 1, filename: KR6q0233_001-J.yaml, hash: 'sha256:c5aba41ed3c9c893bf853cfa07899db6f5b142350790123f73f28b16ccb76d14'}
+  - {seq: 2, filename: KR6q0233_002-J.yaml, hash: 'sha256:80bc20f6db72ecb5dbfad776ad1fa4180e873c89d4051ccf422808e21983b12c'}
+  - {seq: 3, filename: KR6q0233_003-J.yaml, hash: 'sha256:3119367c4215f4734b7d0c3bcfb887a00144c55ba89b26b3d4a18f7756c8999b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0233_000-J.markers.yaml, hash: 'sha256:dcb9105ae07e7b5edcd23feb57bbf60a3b0a7b43a930f81a0b51879a41e51063'}
+  - {seq: 1, role: markers, filename: assets/KR6q0233_001-J.markers.yaml, hash: 'sha256:745724ea98756a6bfe311a618577b372912f624a0fe58f153677ae1a8d422045'}
+  - {seq: 2, role: markers, filename: assets/KR6q0233_002-J.markers.yaml, hash: 'sha256:7a90c794f118588f6c6522b8b482b1a9642aa1ac3283c0f51dd780805b458dbe'}
+  - {seq: 3, role: markers, filename: assets/KR6q0233_003-J.markers.yaml, hash: 'sha256:bb4dbfe4a64348cd3d3e591f681058183a1d6c1cc27644f08f4ec48c28dd4add'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0233_J_000-mulu-1
+    span:
+    - front
+    - 426
+    - 426
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0233_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 7309
+  label: 普陀別菴禪師同門錄卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0233_J_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 五雲千夫性一禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0233_J_001-mulu-2
+    span:
+    - body
+    - 1728
+    - 1728
+  label: 西龍無言性養禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0233_J_001-mulu-3
+    span:
+    - body
+    - 3877
+    - 3877
+  label: 長慶大衍性豫禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0233_J_001-mulu-4
+    span:
+    - body
+    - 5931
+    - 5931
+  label: 廣積立雪照見禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0233_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 7689
+  label: 普陀別菴禪師同門錄卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0233_J_002-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 紫垣性貴禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0233_J_002-mulu-2
+    span:
+    - body
+    - 1169
+    - 1169
+  label: 龍橋天湖性定禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0233_J_002-mulu-3
+    span:
+    - body
+    - 2495
+    - 2495
+  label: 雨花雲林性現禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0233_J_002-mulu-4
+    span:
+    - body
+    - 2981
+    - 2981
+  label: 寶積大笑性崇禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0233_J_002-mulu-5
+    span:
+    - body
+    - 5612
+    - 5612
+  label: 圓通又山性證禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 8759
+  label: 普陀別菴禪師同門錄卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 普陀別菴性統禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-mulu-2
+    span:
+    - body
+    - 3509
+    - 3509
+  label: 總戎袁寶善居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-mulu-3
+    span:
+    - body
+    - 4461
+    - 4461
+  label: 刺史沈克齋居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-mulu-4
+    span:
+    - body
+    - 7747
+    - 7747
+  label: 太守朱茂時居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-mulu-5
+    span:
+    - body
+    - 8034
+    - 8034
+  label: 文學李青眉居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0233_J_003-mulu-6
+    span:
+    - body
+    - 8519
+    - 8519
+  label: 文學張雙承居士
+  type: mulu
+  level: 1
+hash: sha256:d74fe5f42ad7099b236932547a5a2b17d7f79661f30568e32139d4d3ad12d4b0
