@@ -19,12 +19,12 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0233_000-J.yaml, hash: 'sha256:51fb17c96a98587ba31f63a10316a6a153d35852df2a8460155b5322df925ed5'}
+  - {seq: 0, filename: KR6q0233_000-J.yaml, hash: 'sha256:76f8a5048b6c8c1a23dff170db8ebdfcbbdf8dec6325609fb2feded58cfcb64a'}
   - {seq: 1, filename: KR6q0233_001-J.yaml, hash: 'sha256:c5aba41ed3c9c893bf853cfa07899db6f5b142350790123f73f28b16ccb76d14'}
   - {seq: 2, filename: KR6q0233_002-J.yaml, hash: 'sha256:80bc20f6db72ecb5dbfad776ad1fa4180e873c89d4051ccf422808e21983b12c'}
   - {seq: 3, filename: KR6q0233_003-J.yaml, hash: 'sha256:3119367c4215f4734b7d0c3bcfb887a00144c55ba89b26b3d4a18f7756c8999b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0233_000-J.markers.yaml, hash: 'sha256:dcb9105ae07e7b5edcd23feb57bbf60a3b0a7b43a930f81a0b51879a41e51063'}
+  - {seq: 0, role: markers, filename: assets/KR6q0233_000-J.markers.yaml, hash: 'sha256:778ed31f6a33c7306934ca3d679b5b457fcfb1e315407c7944fdf054d449054d'}
   - {seq: 1, role: markers, filename: assets/KR6q0233_001-J.markers.yaml, hash: 'sha256:745724ea98756a6bfe311a618577b372912f624a0fe58f153677ae1a8d422045'}
   - {seq: 2, role: markers, filename: assets/KR6q0233_002-J.markers.yaml, hash: 'sha256:7a90c794f118588f6c6522b8b482b1a9642aa1ac3283c0f51dd780805b458dbe'}
   - {seq: 3, role: markers, filename: assets/KR6q0233_003-J.markers.yaml, hash: 'sha256:bb4dbfe4a64348cd3d3e591f681058183a1d6c1cc27644f08f4ec48c28dd4add'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0233_J_000-mulu-1
     span:
-    - front
+    - body
     - 426
     - 426
   label: 目錄
@@ -219,4 +219,4 @@ table_of_contents:
   label: 文學張雙承居士
   type: mulu
   level: 1
-hash: sha256:d74fe5f42ad7099b236932547a5a2b17d7f79661f30568e32139d4d3ad12d4b0
+hash: sha256:d9193afd83c285430a890e08361c69dc82993ba79cccd84ead6ec32ffaeeaf57
